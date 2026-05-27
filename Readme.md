@@ -1,0 +1,1 @@
+Issues para o gVDI
